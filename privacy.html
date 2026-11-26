@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How LCI Data Pilot uses Google Drive, GitHub Actions, and owner-authorized research snapshots.">
+  <title>Privacy Policy | LCI Data Pilot</title>
+  <style>
+    :root { color-scheme: light; background: #f4f6f5; color: #192825; font: 100%/1.65 system-ui, sans-serif; }
+    body { margin: 0 auto; max-width: 44rem; padding: 2rem 1.25rem 3rem; }
+    header { border-bottom: 1px solid #b8c9c2; padding-bottom: 1rem; }
+    header p { font-weight: 700; margin: 0 0 .5rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; }
+    a { color: #16574d; text-underline-offset: .19em; }
+    a:focus-visible { outline: 2px solid #16574d; outline-offset: 4px; }
+    [aria-current="page"] { font-weight: 700; }
+    h1, h2 { line-height: 1.25; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 2rem 0 1rem; }
+    h2 { font-size: 1.2rem; margin: 1.75rem 0 .35rem; }
+    p { margin: .6rem 0 1.1rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <p>LCI Data Pilot</p>
+    <nav aria-label="Site">
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p>This policy describes how LCI Data Pilot, an owner-operated personal research tool, handles data. This public documentation site has no sign-in, forms, or analytics scripts. GitHub Pages hosts it, and GitHub may process requests under its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+
+    <h2>Google Drive access and purpose</h2>
+    <p>LCI Data Pilot requests the Google Drive <code>drive.file</code> permission. This permission applies to specific files the app creates or that the owner authorizes for use with the app. The tool uses dedicated Drive locations to read its earlier research archives, save and verify new archives and permitted research snapshots, and update a manifest that identifies the current eligible snapshot. The OAuth grant can be refreshed for authorized runs.</p>
+
+    <h2>Storage and processing</h2>
+    <p>LCI Data Pilot uses the owner's local storage and designated Google Drive locations. GitHub Actions can run data collection, validation, packaging and authorized Drive transfers. GitHub Actions secrets hold the credentials used for these runs. Actions produces run logs, and selected output may be retained for a short period as an Actions artifact when the owner requests it. Distribution checks restrict shared outputs to permitted fields, and integrity checks compare file hashes.</p>
+
+    <h2>Owner-authorized review</h2>
+    <p>The owner has used ChatGPT and Gemini Neon to review eligible snapshots, accompanying manifests and the permitted snapshot archive in read-only research checks. The review compares financial values, source references and file hashes. The owner selects the material for review. The separately maintained historical archive, credentials and restricted source material are outside that review scope. These services handle the material they receive under their own settings and policies.</p>
+
+    <h2>Retention, deletion and revocation</h2>
+    <p>Research files remain in the designated Drive and local locations until the owner removes them. GitHub applies its own retention settings to Actions logs and artifacts. To remove copies, the owner can delete files in Drive and local storage, remove Actions logs or artifacts in GitHub, and use the relevant controls for material sent to ChatGPT or Gemini Neon. Revoking LCI Data Pilot's access in <a href="https://myaccount.google.com/connections">Google Account connections</a> stops subsequent use of that authorization. Existing copies require separate removal.</p>
+    <p>For questions about this policy, use the support contact shown on the LCI Data Pilot Google consent screen.</p>
+  </main>
+</body>
+</html>
